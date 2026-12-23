@@ -175,7 +175,7 @@ Merchants can accept Vaelor payments on any website, Shopify store, or custom PO
 
 ```html
 <!-- 1-Line Drop-in Merchant Button -->
-<script src="https://vaelor-network.netlify.app/vaelor-pay.js"
+<script src="./public/vaelor-pay.js"
   data-merchant="@sprig"
   data-amount="19.50"
   data-escrow-hours="24"
@@ -204,7 +204,7 @@ const payment = VaelorPay.createPaymentUri({
 
 // Returns:
 // payment.uri       -> "vaelor://pay?to=@sprig&amount=19.50&protected=24h&memo=Order%20%23757-902"
-// payment.webUrl    -> "https://vaelor-network.netlify.app/?to=@sprig&amount=19.50..."
+// payment.webUrl    -> "https://zoth.tech/tools/vaelor-network/?to=@sprig&amount=19.50..."
 // payment.embedSnippet -> 1-line script tag
 
 // 3. Render Zero-Dependency Vector QR Code SVG
